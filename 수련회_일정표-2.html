@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>수련회 일정표</title>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Noto Sans KR', sans-serif; background: #f3f0e9; color: #2a2620; line-height: 1.7; margin: 0; padding: 0 16px 60px; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header { text-align: center; padding: 40px 14px 18px; }
+  h1 { font-family: 'Gowun Batang', serif; font-size: 2rem; color: #2a3352; margin: 0; }
+  .info { margin-top: 12px; font-size: 0.9rem; color: #6b6353; }
+  .info span { margin: 0 8px; }
+  .day-block { margin-bottom: 22px; }
+  .day-head { font-family: 'Gowun Batang', serif; font-weight: 700; font-size: 1.2rem; color: #2a3352; padding: 9px 0; border-bottom: 3px solid #3a456b; margin-bottom: 8px; }
+  .sched-row { display: flex; gap: 12px; padding: 11px 6px; border-bottom: 1.5px solid #e8e3d6; }
+  .sched-time { flex-shrink: 0; font-weight: 900; color: #3a456b; width: 64px; }
+  .sched-main { flex: 1; }
+  .sched-title { font-weight: 700; }
+  .sched-kind { display: inline-block; font-size: 0.74rem; padding: 1px 9px; border-radius: 10px; margin-left: 6px; }
+  .k-worship { background: #e7eaf3; color: #2a3352; } .k-program { background: #e6f0e6; color: #5d8a5d; }
+  .k-meal { background: #f6ecd6; color: #9a7424; } .k-rest { background: #f0e6ea; color: #b0596a; }
+  .k-move { background: #e4eef2; color: #4a7d99; }
+  .sched-note { font-size: 0.84rem; color: #6b6353; margin-top: 2px; }
+  .print-bar { text-align: center; margin: 20px 0; }
+  .print-bar button { font-family: 'Noto Sans KR', sans-serif; font-weight: 700; font-size: 1rem; padding: 12px 26px; border: none; border-radius: 12px; background: #3a456b; color: #fff; cursor: pointer; }
+  footer { text-align: center; margin-top: 30px; padding-top: 18px; border-top: 1.5px solid #ddd5c3; color: #9a9484; font-size: 0.84rem; }
+  @media print { .print-bar { display: none; } body { background: #fff; } }
+</style></head><body><div class="wrap">
+  <header><h1>수련회 일정표</h1><div class="info"><span>🌏 전도·비전 중심</span><span>🗓️ 2박 3일</span></div></header>
+  <div class="print-bar"><button onclick="window.print()">🖨️ 인쇄 / PDF로 저장</button></div>
+  
+    <div class="day-block">
+      <div class="day-head">1일차</div>
+      
+        <div class="sched-row">
+          <span class="sched-time">14:00</span>
+          <span class="sched-main">
+            <span class="sched-title">집결 및 출발<span class="sched-kind k-move">이동</span></span>
+            <div class="sched-note">교회 앞 집합</div>
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">16:00</span>
+          <span class="sched-main">
+            <span class="sched-title">숙소 도착 · 짐 정리<span class="sched-kind k-move">이동</span></span>
+            <div class="sched-note">방 배정 확인</div>
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">17:30</span>
+          <span class="sched-main">
+            <span class="sched-title">저녁 식사<span class="sched-kind k-meal">식사</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">19:00</span>
+          <span class="sched-main">
+            <span class="sched-title">여는 예배<span class="sched-kind k-worship">예배·말씀</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">21:00</span>
+          <span class="sched-main">
+            <span class="sched-title">중보기도 · 비전 선포<span class="sched-kind k-worship">예배·말씀</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">23:00</span>
+          <span class="sched-main">
+            <span class="sched-title">취침<span class="sched-kind k-rest">휴식</span></span>
+            
+          </span>
+        </div>
+    </div>
+    <div class="day-block">
+      <div class="day-head">2일차</div>
+      
+        <div class="sched-row">
+          <span class="sched-time">07:00</span>
+          <span class="sched-main">
+            <span class="sched-title">경건의 시간<span class="sched-kind k-worship">예배·말씀</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">08:00</span>
+          <span class="sched-main">
+            <span class="sched-title">아침 식사<span class="sched-kind k-meal">식사</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">09:30</span>
+          <span class="sched-main">
+            <span class="sched-title">비전 말씀 집회<span class="sched-kind k-worship">예배·말씀</span></span>
+            <div class="sched-note">부르심</div>
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">12:00</span>
+          <span class="sched-main">
+            <span class="sched-title">점심 식사<span class="sched-kind k-meal">식사</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">14:00</span>
+          <span class="sched-main">
+            <span class="sched-title">전도 훈련 · 간증<span class="sched-kind k-program">프로그램</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">16:00</span>
+          <span class="sched-main">
+            <span class="sched-title">비전 나눔 · 결단<span class="sched-kind k-program">프로그램</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">17:30</span>
+          <span class="sched-main">
+            <span class="sched-title">저녁 식사<span class="sched-kind k-meal">식사</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">19:00</span>
+          <span class="sched-main">
+            <span class="sched-title">저녁 헌신 집회<span class="sched-kind k-worship">예배·말씀</span></span>
+            <div class="sched-note">파송과 결단</div>
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">21:00</span>
+          <span class="sched-main">
+            <span class="sched-title">중보기도 · 비전 선포<span class="sched-kind k-worship">예배·말씀</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">23:00</span>
+          <span class="sched-main">
+            <span class="sched-title">취침<span class="sched-kind k-rest">휴식</span></span>
+            
+          </span>
+        </div>
+    </div>
+    <div class="day-block">
+      <div class="day-head">3일차</div>
+      
+        <div class="sched-row">
+          <span class="sched-time">07:00</span>
+          <span class="sched-main">
+            <span class="sched-title">경건의 시간<span class="sched-kind k-worship">예배·말씀</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">08:00</span>
+          <span class="sched-main">
+            <span class="sched-title">아침 식사<span class="sched-kind k-meal">식사</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">09:30</span>
+          <span class="sched-main">
+            <span class="sched-title">파송 예배<span class="sched-kind k-worship">예배·말씀</span></span>
+            <div class="sched-note">결단과 파송</div>
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">11:00</span>
+          <span class="sched-main">
+            <span class="sched-title">짐 정리 · 숙소 정돈<span class="sched-kind k-move">이동</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">12:00</span>
+          <span class="sched-main">
+            <span class="sched-title">점심 식사<span class="sched-kind k-meal">식사</span></span>
+            
+          </span>
+        </div>
+        <div class="sched-row">
+          <span class="sched-time">13:30</span>
+          <span class="sched-main">
+            <span class="sched-title">출발 · 귀가<span class="sched-kind k-move">이동</span></span>
+            
+          </span>
+        </div>
+    </div>
+  <footer>수련회 · 청소년부 수련회 일정표</footer>
+</div></body></html>
